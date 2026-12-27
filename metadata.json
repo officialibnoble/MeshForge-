@@ -1,0 +1,6 @@
+{
+  "name": "MeshForge",
+  "description": "Create, scan with camera, post-process textures, edit, import, and export 3D meshes and environments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

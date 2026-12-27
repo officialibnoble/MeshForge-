@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">MeshForge</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_library">Library</string>
+    <string name="cd_meshforge_logo">MeshForge 3D Studio</string>
+    <string name="cd_undo">Undo last action</string>
+    <string name="cd_redo">Redo action</string>
+    <string name="cd_reset_camera">Reset camera view</string>
+    <string name="cd_import_export">Import or export 3D files</string>
+    <string name="cd_add_object">Add 3D primitive or environment</string>
+    <string name="cd_delete_object">Delete selected object</string>
+    <string name="cd_duplicate_object">Duplicate selected object</string>
+    <string name="cd_camera_capture">Capture frame for 3D reconstruction</string>
+    <string name="cd_switch_camera">Switch front or back camera</string>
+    <string name="cd_pick_photo">Pick image from gallery</string>
+    <string name="cd_toggle_flash">Toggle camera flash</string>
+    <string name="cd_save_scene">Save current 3D scene</string>
+    <string name="cd_share_file">Share exported 3D file</string>
+    <string name="cd_before_after">Toggle original and post-processed preview</string>
+    <string name="permission_camera_rationale">Camera access lets MeshForge capture real objects and rooms to reconstruct editable 3D meshes and environments on your device.</string>
+</resources>
